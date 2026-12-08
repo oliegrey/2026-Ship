@@ -8,8 +8,7 @@
 </iframe>
 
 ## <span style="color:#6495ED">MAIN CHALLENGE PARTICIPANTS</span>
-### Next update deadline: December 7th
-Please include the word "update" in your message so i can find it when i update this list.
+### FINAL DEADLINE: 1ST JANUARY 00:00
 
 | user            | project                   | last update               |
 | --------------- | ------------------------- | ------------------------- |
