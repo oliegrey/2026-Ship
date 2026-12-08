@@ -14,7 +14,7 @@
 | --------------- | ------------------------- | ------------------------- |
 | oliegrey        | saltminer (2d mmo)        | [<span style="color: green;">07/12/2026</span>](https://discord.com/channels/85338836384628736/1508293762470641775/1574577491551461417) |
 | ickdanny        | SFE                       | [<span style="color: green;">28/11/2026</span>](https://discord.com/channels/85338836384628736/1508293762470641775/1576049178814189581) |
-| cipherphantom37 | Project Axon              | [<span style="color: red;">21/11/2026</span>](https://discord.com/channels/85338836384628736/1508293762470641775/1573749736996081674) |
+| cipherphantom37 | Project Axon              | [<span style="color: green;">08/12/2026</span>](https://discord.com/channels/85338836384628736/1508293762470641775/1579849570958049414) |
 | randomnes       | roguelike                 | [<span style="color: green;">07/12/2026</span>](https://discord.com/channels/85338836384628736/1508293762470641775/1579633538846957642) |
 
 ## <span style="color:#B8860B">DEMO/VERTICAL SLICE PARTICIPANTS</span>
